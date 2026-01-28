@@ -1,0 +1,149 @@
+#bit{
+    background-color: rgb(203, 137, 52);
+    border-radius: 50px;
+    width: 100px;
+    height: 50px;
+}
+#bit a{
+    font-style: italic;
+    text-decoration: none;
+    
+}
+#admin{
+    background-color: rgb(168, 118, 215);
+    position: sticky;
+    padding-left: 5%;
+    padding-right: 5%;
+    padding-top: 10%;
+    padding-bottom: 10%;
+}
+#admin li{
+    font-size: medium;
+    text-decoration-color: darkred;
+    font-style: oblique;
+    font-weight: 100%;
+}
+#he{
+    font-weight: 200%;
+    font-size: larger;
+    text-align: center;
+}
+#ivo{
+    list-style: none;
+    display: flex;
+}
+#ivo li{
+    padding-right: 150px;
+}
+#stud{
+    background-color: aquamarine;
+    position: sticky;
+    padding-left: 5%;
+    padding-right: 5%;
+    padding-top: 10%;
+    padding-bottom: 10%
+}
+#cou{
+    font-weight: 200%;
+    font-size: larger;
+    text-align: center;
+    text-decoration-color: rgb(161, 72, 9);
+}
+#die{
+    display: flex;
+    list-style: none;
+}
+#die li{
+    padding-right: 150px;
+}
+#stud li{
+font-size: medium;
+text-decoration-color: rgb(117, 16, 63);
+font-style: oblique;
+font-weight: 100;
+}
+p{
+    opacity: 0.4;
+}
+#mum{
+    background-color: rgb(41, 79, 150);
+    position: sticky;
+    padding-left: 5%;
+    padding-right: 5%;
+    padding-bottom: 10%;
+    padding-top: 10%;
+}
+#cyn{
+    font-size: larger;
+    font-style: oblique;
+    text-align: center;
+}
+#reg{
+   list-style: none;
+   display: flex; 
+}
+#reg li{
+    padding-right: 150px;
+    font-style: italic;
+}
+#DAD{
+    background-color: blue;
+}
+
+
+#moma{
+    background-color: rgb(156, 209, 209);
+}
+#DAD .row{
+    position: sticky;
+    padding-left: 5%;
+    padding-right: 5%;
+    padding-bottom: 10%;
+    padding-top: 10%;
+}
+#moma .row{
+    position: sticky;
+    padding-left: 5%;
+    padding-right: 5%;
+    padding-top: 10%;
+    padding-bottom: 10%;
+}
+.rival{
+    background-color: cornflowerblue;
+    color:black ;
+    width: 100px;
+    height: 50px;
+    border-radius: 50px;
+}
+.rival:hover{
+    background-color: aliceblue;
+    color:brown ;
+}
+#fury{
+    background-color: blueviolet;
+    border-radius: 50px;
+    width: 100px;
+    height: 50px;
+    margin-top: 5px;
+}
+.card{
+    width: 18rem;
+}
+img{
+    height:250px ;
+}
+.fa{
+    height: 35px;
+    width: 30px;
+    background-color: aqua;
+    padding-left: 20px;
+    padding-top: 20px;
+    padding-bottom: 30px;
+    padding-right: 30px;
+    
+}
+
+
+
+
+
